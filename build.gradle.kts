@@ -3,8 +3,8 @@ import org.gradle.plugin.compatibility.compatibility
 plugins {
     `java-gradle-plugin`
     `maven-publish`
-    id("org.jetbrains.kotlin.jvm") version "2.4.10"
-    id("com.gradle.plugin-publish") version "2.1.1"
+    id("org.jetbrains.kotlin.jvm") version "2.4.21"
+    id("com.gradle.plugin-publish") version "2.2.1"
     id("org.gradle.plugin-compatibility") version "1.1.0"
 }
 
